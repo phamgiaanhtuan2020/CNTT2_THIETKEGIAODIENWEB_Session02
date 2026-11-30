@@ -1,0 +1,21 @@
+Bước 1: Gán tầng
+Nội dung	Tầng	Cỡ / đậm	Line-height
+68.400đ	H1	32 / Bold	32×1,25 = 40
+Lộ trình	H2	24 / SemiBold	24×1,25 = 30
+Tên tài xế	H3	20 / SemiBold	20×1,3 = 26
+Dòng cước	Body	16 / Regular	16×1,5 = 24
+Dòng phụ phí	Body	16 / Regular	16×1,5 = 24
+Biển số 30K-108.01	Body Mono	16 / Medium	16×1,5 = 24
+Mã chuyến GR-20108K	Body Mono	16 / Medium	16×1,5 = 24
+Ghi chú	Caption	12 / Regular	12×1,5 = 18
+Font: Be Vietnam Pro (H1–H3), Inter (Body, Caption), JetBrains Mono (mã định danh).
+Bước 3: Ký tự dễ nhầm trong GR-20108K: 3 ký tự (hai số 0 và một số 1), không có chữ O hay I.
+Bước 4: Ứng dụng
+Tổng tiền: H1 32/40. Tên cửa hàng: H2 24/30. Tên món: Body 16/24. Ghi chú: Caption 12/18.
+Mình đã áp dụng ở đâu: (1) Chi tiết đơn hàng, đưa tổng tiền lên H1 cho dễ thấy. (2) Mã đơn dùng font Mono để đối chiếu không nhầm 0 và 1.
+Design
+Khung 375×812, lề 16, vùng nội dung 343, 4 cột, rãnh 16.
+Tên khoản mục căn trái ở x=16, số tiền căn phải ở x=359, cùng một hàng ngang.
+Thứ tự từ trên xuống: Tổng (H1) → Lộ trình → Tài xế → Biển số → Mã chuyến → Cước → Phụ phí → Ghi chú.
+Lộ trình và Ghi chú tối đa 2 dòng, dài hơn thì cắt bằng "...". Các dòng khoản mục chỉ 1 dòng.
+Màu chữ: #111827 cho tiêu đề và Mono, #1F2937 cho Body, #5F6368 cho Caption.

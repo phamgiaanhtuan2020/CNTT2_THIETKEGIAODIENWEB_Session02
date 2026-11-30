@@ -1,0 +1,27 @@
+Bước 1: Số đo
+
+Vùng nội dung: 375 − 32 = 343px
+Một cột: (343 − 48) ÷ 4 = 73,75px
+Ô tên xe (2 cột): 2×73,75 + 16 = 163,5px
+Nút Đặt xe (4 cột): 343px
+Tổng 3 hàng: 3×56 + 2×8 = 184px
+
+Bước 3: Phân cấp
+
+Kích thước: nút Đặt xe (48×343) lớn nhất. Tên xe và giá 16px, thời gian chờ 12px.
+Tương phản: chỉ nút dùng #10B981. Hàng chọn dùng viền đậm #0F172A.
+Khoảng trắng: hàng cách nhau 8, nút tách xa danh sách.
+Vị trí: nút ở đáy, giá luôn ở cột 4 căn phải.
+F-Pattern: hàng Bike → mép trái xuống → so sánh cột giá → nút Đặt xe.
+
+Bước 4: Mình đã áp dụng ở đâu (mẫu, bạn thay bằng dữ liệu thật)
+
+Danh sách quán trong app giao đồ ăn: 3 hàng cao 56, cách 8, tổng 184. Tên ở cột 1–2, thời gian ở cột 3, giá ở cột 4.
+Phí giao thẳng một cột phải để dễ so sánh, chỉ nút Đặt món dùng màu nhấn.
+Design
+Lưới: 375×812, lề 16, rãnh 16, 4 cột.
+3 hàng cao 56, y = 160, 224, 288.
+Tên xe 16px SemiBold (cột 1–2), chờ 12px Regular (cột 3), giá 16px Bold (cột 4, căn phải x=359).
+Car 4 chỗ = Selected: viền 2px đậm, nền #F1F5F9, có dấu ✓ và chữ "Đã chọn".
+Nút Đặt xe: x=16, y=724, 343×48, nền #10B981, chữ #0F172A.
+Dữ liệu: Bike 3 phút 18.000đ · Car 4 chỗ 5 phút 25.200đ · Car 7 chỗ 7 phút 31.200đ.
